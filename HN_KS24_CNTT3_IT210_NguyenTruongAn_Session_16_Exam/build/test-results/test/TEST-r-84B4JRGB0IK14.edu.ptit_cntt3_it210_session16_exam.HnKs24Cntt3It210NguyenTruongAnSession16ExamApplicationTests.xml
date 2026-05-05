@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-05T06:22:36.679Z" hostname="DESKTOP-4NT51VD" time="11.417">
+  <properties/>
+  <testcase name="contextLoads()" classname="ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests" time="0.582"/>
+  <system-out><![CDATA[13:22:37.149 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests]: HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:22:37.372 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplication for test class ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests
+13:22:37.571 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests]: HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:22:37.574 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplication for test class ra.edu.ptit_cntt3_it210_session16_exam.HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-05T13:22:38.273+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] yenTruongAnSession16ExamApplicationTests : Starting HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests using Java 17.0.17 with PID 12304 (started by suki6 in D:\JavaWeb\HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam)
+2026-05-05T13:22:38.276+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] yenTruongAnSession16ExamApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-05-05T13:22:39.469+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-05T13:22:39.561+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 2 JPA repository interfaces.
+2026-05-05T13:22:40.662+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-05T13:22:40.801+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-05T13:22:41.837+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-05T13:22:41.922+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-05T13:22:42.625+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@565c887e
+2026-05-05T13:22:42.628+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-05T13:22:42.762+07:00  WARN 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-05T13:22:42.824+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/canteen_db?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: canteen_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-05T13:22:44.374+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table transaction_history (
+        id bigint not null auto_increment,
+        amount decimal(38,2),
+        wallet_id bigint,
+        primary key (id)
+    ) engine=InnoDB
+Hibernate: 
+    create table wallet (
+        id bigint not null auto_increment,
+        balance decimal(38,2),
+        primary key (id)
+    ) engine=InnoDB
+Hibernate: 
+    alter table transaction_history 
+       add constraint FKe2jscvm36darej65wq3brf4f2 
+       foreign key (wallet_id) 
+       references wallet (id)
+2026-05-05T13:22:44.664+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-05T13:22:44.886+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-05T13:22:45.199+07:00  WARN 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-05T13:22:47.183+07:00  INFO 12304 --- [HN_KS24_CNTT3_IT210_NguyenTruongAn_Session_16_Exam] [    Test worker] yenTruongAnSession16ExamApplicationTests : Started HnKs24Cntt3It210NguyenTruongAnSession16ExamApplicationTests in 9.406 seconds (process running for 12.076)
+Hibernate: 
+    select
+        count(*) 
+    from
+        wallet w1_0
+Hibernate: 
+    insert 
+    into
+        wallet
+        (balance) 
+    values
+        (?)
+Hibernate: 
+    insert 
+    into
+        wallet
+        (balance) 
+    values
+        (?)
+Hibernate: 
+    insert 
+    into
+        wallet
+        (balance) 
+    values
+        (?)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
